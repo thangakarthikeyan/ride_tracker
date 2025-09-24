@@ -7,5 +7,15 @@ import com.pluralsight.model.Ride;
 public interface RideRepository {
 
 	List<Ride> getRides();
+	
+	Ride createRide(Ride ride);
+
+	Ride getRide(int rideId);
+
+	Ride updateRide(Ride ride);
+
+	void batchUpdate(List<Object[]> pairs);
+
+	Object deleteRide(int id);
 
 }
